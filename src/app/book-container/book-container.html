@@ -1,0 +1,40 @@
+<div class="container">
+  <h1>📚 Catalogue de Livres</h1>
+  
+  <div class="stats">
+    <p>Total de livres: <strong>{{ totalBooks }}</strong></p>
+  </div>
+
+  <div class="main-layout">
+    <div class="form-section">
+      <app-book-form 
+        [categories]="categories"
+        [selectedBook]="selectedBook"
+        (bookAdded)="addBook($event)"
+        (editCancelled)="cancelEdit()">
+      </app-book-form>
+    </div>
+
+    <div class="list-section">
+      <div class="search-sort">
+        <input 
+          type="text" 
+          placeholder="🔍 Rechercher par titre ou auteur..." 
+          [(ngModel)]="searchTerm"
+          class="search-input">
+        
+        <select [(ngModel)]="sortBy" class="sort-select">
+          <option value="none">Sans tri</option>
+          <option value="category">Trier par catégorie</option>
+          <option value="available">Trier par disponibilité</option>
+        </select>
+      </div>
+
+      <app-book-list 
+        [books]="filteredAndSortedBooks"
+        (deleteBook)="deleteBook($event)"
+        (editBook)="editBook($event)">
+      </app-book-list>
+    </div>
+  </div>
+</div>

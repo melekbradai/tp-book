@@ -1,0 +1,116 @@
+.list-container {
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+h2 {
+  margin-top: 0;
+  color: #333;
+  border-bottom: 2px solid #007bff;
+  padding-bottom: 10px;
+}
+
+.no-books {
+  text-align: center;
+  color: #999;
+  padding: 20px;
+  font-style: italic;
+}
+
+.books-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+.books-table thead {
+  background: #f5f5f5;
+  font-weight: 600;
+  color: #333;
+}
+
+.books-table th {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 2px solid #ddd;
+}
+
+.books-table td {
+  padding: 12px;
+  border-bottom: 1px solid #eee;
+}
+
+.books-table tbody tr:hover {
+  background: #f9f9f9;
+}
+
+.books-table tr.unavailable {
+  opacity: 0.7;
+}
+
+.category-badge {
+  display: inline-block;
+  background: #007bff;
+  color: white;
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.available {
+  color: #28a745;
+  font-weight: 600;
+}
+
+.unavailable {
+  color: #dc3545;
+  font-weight: 600;
+}
+
+.actions {
+  display: flex;
+  gap: 10px;
+}
+
+button.btn-edit,
+button.btn-delete {
+  padding: 6px 10px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: transform 0.2s;
+}
+
+button.btn-edit {
+  background: #ffc107;
+  color: black;
+}
+
+button.btn-edit:hover {
+  transform: scale(1.1);
+  background: #e0a800;
+}
+
+button.btn-delete {
+  background: #dc3545;
+  color: white;
+}
+
+button.btn-delete:hover {
+  transform: scale(1.1);
+  background: #c82333;
+}
+
+@media (max-width: 768px) {
+  .books-table {
+    font-size: 12px;
+  }
+
+  .books-table th,
+  .books-table td {
+    padding: 8px;
+  }
+}
